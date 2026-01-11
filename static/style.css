@@ -1,0 +1,70 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f8f9fa;
+}
+
+.bg-light-gradient {
+    background: linear-gradient(135deg, #e0eaec 0%, #f9f9f9 100%);
+}
+
+.card {
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card-header {
+    background: linear-gradient(45deg, #2ecc71, #27ae60);
+    border-bottom: 0;
+}
+
+.nav-pills .nav-link {
+    color: #555;
+    background-color: #fff;
+    border: 1px solid #ddd;
+    margin: 0 5px;
+    transition: all 0.3s;
+}
+
+.nav-pills .nav-link.active {
+    background-color: #2ecc71;
+    color: #fff;
+    border-color: #2ecc71;
+    box-shadow: 0 4px 6px rgba(46, 204, 113, 0.3);
+}
+
+.upload-area {
+    cursor: pointer;
+    transition: all 0.3s;
+    background-color: #fcfcfc;
+}
+
+.upload-area:hover {
+    background-color: #f0f0f0;
+    border-color: #2ecc71 !important;
+}
+
+.btn-primary {
+    background-color: #2ecc71;
+    border-color: #2ecc71;
+    transition: all 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #27ae60;
+    border-color: #27ae60;
+    transform: scale(1.02);
+}
+
+#video-feed {
+    background-color: #000;
+    transform: scaleX(-1); /* Mirror effect */
+}
+
+/* Spinner */
+.spinner-border {
+    width: 3rem;
+    height: 3rem;
+}
